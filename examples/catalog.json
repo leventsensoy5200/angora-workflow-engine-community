@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "skills": [
+    {"id":"define-goal","title":"Define the goal","requires":[],"conflicts":[],"deliverable":"A bounded objective and constraints","acceptance":["Objective has a measurable outcome","Out-of-scope work is stated"],"provenance":{"author":"Angora Studio","source":"Original synthetic community example","rights_status":"original-example"}},
+    {"id":"map-process","title":"Map the process","requires":["define-goal"],"conflicts":[],"deliverable":"A sequence of inputs, steps, and decisions","acceptance":["Each step names its input and result","Failure paths are identified"],"provenance":{"author":"Angora Studio","source":"Original synthetic community example","rights_status":"original-example"}},
+    {"id":"write-checks","title":"Define acceptance checks","requires":["map-process"],"conflicts":[],"deliverable":"An acceptance checklist","acceptance":["Each objective has a corresponding check","Unverified results are identified"],"provenance":{"author":"Angora Studio","source":"Original synthetic community example","rights_status":"original-example"}},
+    {"id":"draft-message","title":"Draft a status note","requires":["define-goal"],"conflicts":[],"deliverable":"A short draft for human review","acceptance":["Facts and unknowns are separated","No message is sent automatically"],"provenance":{"author":"Angora Studio","source":"Original synthetic community example","rights_status":"original-example"}}
+  ],
+  "recipes": [
+    {"id":"process-planning","project_type":"workflow","tags":["planning"],"skills":["write-checks"]},
+    {"id":"status-drafting","project_type":"communication","tags":["status"],"skills":["draft-message"]}
+  ]
+}
