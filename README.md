@@ -4,6 +4,12 @@ An independent, local command-line planning engine for skill-and-recipe based AI
 
 This preview is a separate, newly authored implementation inspired by the Angora Master Skill Selector's workflow concept. It contains **4 original synthetic example skills and 2 example recipes**, not the private 1,158-skill / 62-recipe / 19-project-type catalog. No frontend is required. Compatibility with the private catalog has not been established. No existing AngoraStudioSkill project is replaced.
 
+## Upstream source index (link-only)
+
+[Browse the 1,157-entry upstream source index](SOURCE_CATALOG.md): 1,291 distinct pinned source-file links in 78 repositories. This is an independent reference list, not the private catalog, a collection of redistributed skill bodies, or an engine-ready catalog. No third-party source text or assets are bundled. Root-license observations are not redistribution clearance. Review each upstream work and its dependencies before use. The engine and its sample recipes are unchanged.
+
+**Türkçe:** [1.157 kaynak kaydını inceleyin](SOURCE_CATALOG.md). Bu yalnızca kaynak bağlantıları listesidir; beceri metinlerini içermez, otomatik kurulum veya çalıştırma yapmaz. Kaynakların kendi lisansları geçerlidir.
+
 ## Quick start
 
 Python 3.10 or newer; no third-party dependencies. From this directory:
